@@ -1,0 +1,133 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "添加帐号",
+                "description": "选择验证方式",
+                "data": {
+                    "action": "方式"
+                }
+            },
+            "login": {
+                "description": "配置帐号",
+                "data": {
+                    "account": "手机号或邮箱",
+                    "password": "密码",
+                    "scan_interval": "刷新间隔(秒)",
+                    "auto_own_data": "自动认领数据(默认使用者)",
+                    "auto_update_detail": "自动刷新详情(默认使用者)",
+                    "multi_users": "启用多使用者"
+                }
+            },
+            "quickLogin": {
+                "description": "快速登录",
+                "data": {
+                    "account": "手机号码"
+                }
+            },
+            "quickLogin2": {
+                "description": "校验验证码(留空表示刷新)",
+                "data": {
+                    "verification_code": "验证码",
+                    "scan_interval": "刷新间隔(秒)",
+                    "auto_own_data": "自动认领数据(默认使用者)",
+                    "auto_update_detail": "自动刷新详情(默认使用者)",
+                    "multi_users": "启用多使用者"
+                }
+            },
+            "reauth_type": {
+                "title": "重新登录",
+                "description": "选择验证方式",
+                "data": {
+                    "action": "方式"
+                }
+            },
+            "reauth_login": {
+                "description": "重新登录",
+                "data": {
+                    "account": "手机号或邮箱",
+                    "password": "密码",
+                    "scan_interval": "刷新间隔(秒)",
+                    "auto_own_data": "自动认领数据(默认使用者)",
+                    "auto_update_detail": "自动刷新详情(默认使用者)",
+                    "multi_users": "启用多使用者"
+                }
+            },
+            "reauth_quickLogin": {
+                "description": "重新登录",
+                "data": {
+                    "account": "手机号码"
+                }
+            },
+            "reauth_quickLogin2": {
+                "description": "校验验证码(留空表示刷新)",
+                "data": {
+                    "verification_code": "验证码",
+                    "scan_interval": "刷新间隔(秒)",
+                    "auto_own_data": "自动认领数据(默认使用者)",
+                    "auto_update_detail": "自动刷新详情(默认使用者)",
+                    "multi_users": "启用多使用者"
+                }
+            }
+        },
+        "error": {
+            "unknown_error": "未知错误",
+            "login_failed": "登录失败"
+        },
+        "abort": {
+            "account_exists": "帐号已存在",
+            "invalid_context": "无效上下文",
+            "entry_not_found": "未找到条目",
+            "invalid_auth_type": "无效的认证方式",
+            "already_configured": "重复的条目",
+            "reauth_successful": "重新验证完成"
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "description": "修改配置",
+                "data": {
+                   "scan_interval": "刷新间隔(秒)",
+                   "auto_own_data": "自动认领数据(默认使用者)",
+                   "auto_update_detail": "自动刷新详情(默认使用者)",
+                   "multi_users": "启用多使用者"
+                }
+            }
+        }
+    },
+    "device": {
+        "smart_scale": {
+            "name": "{owner}的体脂秤"
+        }
+    },
+    "entity": {
+        "sensor": {
+            "weight": {
+                "name": "未认领数据"
+            },
+            "detail": {
+                "name": "{nickname}的数据详情"
+            }
+        }
+    },
+    "services":{
+        "own_data": {
+            "description": "认领数据",
+            "fields": {
+                "entity_id": {
+                    "description": "选择一个使用人"
+                },
+                "raw_data_id": {
+                    "description": "数据ID"
+                },
+                "member_id": {
+                    "description": "认领数据的成员ID(默认为选择的使用人)"
+                },
+                "update_immediately": {
+                    "description": "成功后立即刷新"
+                }
+            }
+        }
+    }
+}
